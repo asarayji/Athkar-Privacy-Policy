@@ -1,0 +1,103 @@
+ATHKAR PRIVACY POLICY
+
+Effective date: May 31, 2026
+
+Athkar ("the App") is provided by MozonSoft / Mozon Technologies. This Privacy Policy explains what information the App uses, how it is used, and the choices available to users.
+
+1. Summary
+
+Athkar is designed to be ad-free, privacy-first, and local-first. Most user data is stored only on the user's device. The App does not require account creation and does not sell personal information.
+
+2. Information the App May Access
+
+The App may access or process the following information depending on which features the user enables:
+
+- Location data: used only to calculate prayer times near the user, determine Qibla direction, and help open nearby mosque map searches.
+- Notification settings: used to schedule athkar reminders, prayer notifications, and fasting reminders.
+- App preferences and usage data stored locally on the device: such as language, theme, progress, tasbeeh counters, fasting records, downloaded audio paths, and reminder choices.
+- Internet connection: used to fetch prayer times, Quran-related content, or open external links/maps when the user uses those features.
+
+3. How Information Is Used
+
+The App uses data only to provide app functionality, including:
+
+- calculating prayer times and Qibla direction
+- scheduling and restoring reminders and notifications
+- saving user settings and progress locally on the device
+- playing or downloading Quran/athkar audio selected by the user
+- sharing app content when the user explicitly chooses to use the share feature
+
+4. Data Stored on the Device
+
+Athkar stores certain information locally on the user's device using local app storage and SQLite. This may include:
+
+- app settings
+- reminder schedules
+- prayer-related preferences
+- tasbeeh history or counters
+- fasting records
+- community duaa moderation state
+- cached or downloaded audio file paths
+
+This local data is used only so the App can function properly for the user.
+
+5. Permissions
+
+Athkar may request the following permissions:
+
+- Location permission: for prayer times based on current location and Qibla calculation
+- Notification permission: for prayer, athkar, and fasting reminders
+- Vibration permission: for notification behavior
+- Boot completed / exact alarm related permissions on Android: so reminders can continue working after device restart and fire on time
+
+If a user denies location permission, some features may fall back to approximate defaults or may not function fully.
+
+6. Third-Party Services and Network Requests
+
+When the user uses certain online features, the App may connect to third-party services, including:
+
+- AlAdhan API for prayer times
+- Quran.com API for verse-related content
+- AlQuran Cloud API for tafsir or Quran-related content
+- Google Maps or map links when the user chooses mosque or map features
+
+These services may receive technical request data such as IP address, device network metadata, and request parameters as part of normal internet communication. Their handling of data is governed by their own privacy policies.
+
+7. Advertising and Data Selling
+
+Athkar does not show third-party ads inside the App and does not sell personal information.
+
+8. Children
+
+Athkar is intended for general audiences and Islamic remembrance and utility use. The App does not knowingly collect personal information from children through account registration or direct submission features.
+
+9. Data Sharing
+
+Athkar does not share personal data with third parties except when necessary to provide a feature the user chooses to use, such as requesting prayer times from an external API or opening an external map or share action.
+
+10. Data Retention
+
+Because most data is stored locally on the device, it remains on the device until the user clears app data, uninstalls the App, or changes/removes the stored content from within the App.
+
+11. Security
+
+We take reasonable steps to keep the App privacy-focused and local-first. However, no method of storage or internet transmission is completely secure.
+
+12. User Choices
+
+Users can:
+
+- deny location permission
+- disable notifications
+- avoid using online features
+- uninstall the App or clear local app data
+
+13. Changes to This Privacy Policy
+
+This Privacy Policy may be updated from time to time. Any updated version should replace this document and include a revised effective date.
+
+14. Contact
+
+Developer: MozonSoft / Mozon Technologies
+Website: www.mozon-tech.com
+
